@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Bar chart with a magnifier">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a1408"/><stop offset="1" stop-color="#ff7a45"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#g)"/>
+<circle cx="690" cy="80" r="120" fill="#ffffff" opacity="0.07"/>
+<rect x="230" y="300" width="70" height="110" rx="12" fill="#ffffff" opacity="0.85"/>
+<rect x="320" y="250" width="70" height="160" rx="12" fill="#ffffff" opacity="0.7"/>
+<rect x="410" y="190" width="70" height="220" rx="12" fill="#ffffff" opacity="0.55"/>
+<rect x="500" y="130" width="70" height="280" rx="12" fill="#ffffff" opacity="0.4"/>
+<path d="M250 250 L340 205 L430 160 L545 110" fill="none" stroke="#ffe2d3" stroke-width="7" stroke-linecap="round" stroke-dasharray="14 14" opacity="0.8"/>
+<circle cx="560" cy="300" r="62" fill="none" stroke="#ffffff" stroke-opacity="0.75" stroke-width="10"/>
+<line x1="604" y1="346" x2="660" y2="402" stroke="#ffffff" stroke-opacity="0.75" stroke-width="16" stroke-linecap="round"/>
+</svg>

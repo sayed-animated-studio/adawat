@@ -20,7 +20,8 @@ p{margin:0 0 14px}
 @media(min-width:620px){.grid{grid-template-columns:1fr 1fr;gap:18px}}
 .pcard{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .pcard:hover{border-color:var(--accent)}
-.pcard-media{display:block;background:#0e1116;line-height:0}
+.pcard-media{display:block;background:#0e1116;line-height:0;position:relative}
+.pcard-media .kind{position:absolute;inset-inline-start:8px;top:8px;margin:0;background:rgba(8,10,14,.6);color:#fff;font-size:.7rem;padding:3px 9px;border-radius:999px}
 .pcard-media img{width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;display:block}
 .pcard-body{padding:12px 12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
 .pcard-name{margin:0;font-size:1rem;line-height:1.35;font-weight:700}

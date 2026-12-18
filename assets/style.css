@@ -36,6 +36,11 @@ ul{margin:8px 0 0;padding-inline-start:20px}
 li{margin:6px 0}
 .cta{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:700;text-decoration:none;padding:13px 22px;border-radius:12px;margin:8px 0 4px}
 .cta:hover{opacity:.92}
+.qual{font-size:.8rem;color:var(--muted);margin-top:2px}
+.pricerows{list-style:none;padding:0;margin:6px 0 12px}
+.pricerows li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding:6px 0;margin:0;font-size:.95rem}
+.pricerows li:last-child{border-bottom:0}
+.pricerows strong{font-weight:700;text-align:end}
 .note{font-size:.85rem;color:var(--muted)}
 footer.site{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font-size:.86rem}
 footer.site p{margin:0 0 8px}

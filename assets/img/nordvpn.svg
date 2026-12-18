@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Shield with a check mark">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2545"/><stop offset="1" stop-color="#2f7bf6"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#g)"/>
+<g fill="#ffffff" opacity="0.12">
+<circle cx="120" cy="90" r="5"/><circle cx="180" cy="140" r="4"/><circle cx="90" cy="190" r="4"/><circle cx="640" cy="110" r="5"/><circle cx="700" cy="170" r="4"/><circle cx="660" cy="60" r="3"/><circle cx="150" cy="380" r="5"/><circle cx="210" cy="430" r="4"/><circle cx="680" cy="400" r="5"/><circle cx="620" cy="440" r="4"/>
+</g>
+<path d="M400 78 L560 136 V250 c0 82-58 140-160 174-102-34-160-92-160-174V136z" fill="#ffffff" opacity="0.14" stroke="#ffffff" stroke-opacity="0.55" stroke-width="6"/>
+<path d="M400 108 L528 154 V250 c0 66-47 113-128 141-81-28-128-75-128-141V154z" fill="#ffffff" opacity="0.08"/>
+<path d="M344 248 l38 38 78 -82" fill="none" stroke="#7ef0c4" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

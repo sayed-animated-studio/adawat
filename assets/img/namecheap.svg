@@ -1,16 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Globe with a domain label">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04392d"/><stop offset="1" stop-color="#12b98d"/></linearGradient></defs>
-<rect width="800" height="500" fill="url(#g)"/>
-<circle cx="140" cy="110" r="120" fill="#ffffff" opacity="0.06"/>
-<circle cx="680" cy="420" r="150" fill="#ffffff" opacity="0.05"/>
-<circle cx="380" cy="240" r="128" fill="none" stroke="#eafff8" stroke-opacity="0.85" stroke-width="6"/>
-<ellipse cx="380" cy="240" rx="52" ry="128" fill="none" stroke="#eafff8" stroke-opacity="0.55" stroke-width="4"/>
-<ellipse cx="380" cy="240" rx="92" ry="128" fill="none" stroke="#eafff8" stroke-opacity="0.35" stroke-width="3"/>
-<line x1="252" y1="240" x2="508" y2="240" stroke="#eafff8" stroke-opacity="0.55" stroke-width="4"/>
-<line x1="262" y1="185" x2="498" y2="185" stroke="#eafff8" stroke-opacity="0.3" stroke-width="3"/>
-<line x1="262" y1="295" x2="498" y2="295" stroke="#eafff8" stroke-opacity="0.3" stroke-width="3"/>
-<rect x="430" y="330" width="250" height="74" rx="20" fill="#ffffff"/>
-<circle cx="470" cy="367" r="13" fill="#0a8f6c"/>
-<rect x="496" y="360" width="120" height="14" rx="7" fill="#0a8f6c" opacity="0.75"/>
-<rect x="496" y="382" width="80" height="10" rx="5" fill="#0a8f6c" opacity="0.4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Globe">
+<rect width="800" height="500" fill="#f4f4f0"/>
+<circle cx="400" cy="250" r="150" fill="#e9efec"/>
+<g fill="none" stroke="#16544c" stroke-width="7">
+<circle cx="400" cy="250" r="112"/>
+<ellipse cx="400" cy="250" rx="46" ry="112" stroke-width="5" opacity="0.65"/>
+<line x1="288" y1="250" x2="512" y2="250" stroke-width="5" opacity="0.65"/>
+<line x1="302" y1="205" x2="498" y2="205" stroke-width="4" opacity="0.35"/>
+<line x1="302" y1="295" x2="498" y2="295" stroke-width="4" opacity="0.35"/>
+</g>
 </svg>

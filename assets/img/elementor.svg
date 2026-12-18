@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Page layout blocks">
+<rect width="800" height="500" fill="#f4f4f0"/>
+<circle cx="400" cy="250" r="150" fill="#e9efec"/>
+<g fill="none" stroke="#16544c" stroke-width="7">
+<rect x="262" y="146" width="276" height="208" rx="14"/>
+<line x1="330" y1="146" x2="330" y2="354" stroke-width="6" opacity="0.8"/>
+<line x1="330" y1="250" x2="538" y2="250" stroke-width="6" opacity="0.45"/>
+</g>
+</svg>

@@ -5,6 +5,7 @@
 // product. Leave a value empty to keep the plain product URL already on the page.
 window.ADAWAT_LINKS = {
   "air-fryer": "",
+  "hand-blender": "",
   "kettle": "",
   "spice-rack": "",
   "word-search-dementia": "",

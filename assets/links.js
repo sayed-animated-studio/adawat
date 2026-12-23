@@ -10,6 +10,10 @@ window.ADAWAT_LINKS = {
   "spice-rack": "",
   "word-search-dementia": "",
   "word-search-jumbo": "",
-  "egyptian-proverbs": ""
-  // Redbubble designs link to our own shop, not to an affiliate program.
+  "egyptian-proverbs": "",
+  // Redbubble designs — poster (art print) pages, not t-shirts.
+  "opossum": "https://www.redbubble.com/i/poster/Opossum-Carrying-Babies-Vintage-Engraving-by-sayedaborade/186557709/flk2",
+  "saiga": "https://www.redbubble.com/i/poster/Saiga-Antelope-Vintage-Weird-Animal-Engraving-by-sayedaborade/186491939/flk2",
+  "pufferfish": "https://www.redbubble.com/i/poster/Emotionally-Inflated-Pufferfish-Vintage-Fish-Engraving-by-sayedaborade/186491671/flk2",
+  "pangolin": "https://www.redbubble.com/i/poster/Pangolin-Vintage-Rare-Animal-Engraving-on-Parchment-Silhouette-by-sayedaborade/186677024/flk2",
 };

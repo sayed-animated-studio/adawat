@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://sayed-animated-studio.github.io/adawat/sitemap.xml
